@@ -1,0 +1,15 @@
+# Data collection
+trafilatura>=1.6.0
+langdetect>=1.0.9
+requests>=2.28.0
+pyyaml>=6.0
+tqdm>=4.64.0
+
+# NLP pipeline
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+numpy>=1.24.0
+
+# Paper tools (optional — only needed for docx generation)
+python-docx>=0.8.11

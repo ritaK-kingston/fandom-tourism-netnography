@@ -1,0 +1,336 @@
+{
+  "theme_prevalence": {
+    "total_passages": 19832,
+    "coded_passages": 2921,
+    "overall_theme": {
+      "bridging_fiction_reality": 3738,
+      "collective_belonging": 1937,
+      "nostalgia_reconnection": 818
+    },
+    "overall_subtheme": {
+      "bridging_fiction_reality/sensory_immersion": 1277,
+      "collective_belonging/ongoing_community": 1210,
+      "bridging_fiction_reality/behind_the_scenes": 1053,
+      "bridging_fiction_reality/reality_verification": 721,
+      "bridging_fiction_reality/narrative_completion": 687,
+      "collective_belonging/instant_community": 635,
+      "nostalgia_reconnection/childhood_identity": 476,
+      "nostalgia_reconnection/intergenerational": 178,
+      "nostalgia_reconnection/escapism_coping": 164,
+      "collective_belonging/shared_grief": 92
+    },
+    "by_fandom_theme": {
+      "harry_potter": {
+        "bridging_fiction_reality": 1366,
+        "collective_belonging": 908,
+        "nostalgia_reconnection": 366
+      },
+      "game_of_thrones": {
+        "bridging_fiction_reality": 833,
+        "collective_belonging": 499,
+        "nostalgia_reconnection": 200
+      },
+      "sherlock": {
+        "bridging_fiction_reality": 945,
+        "collective_belonging": 104,
+        "nostalgia_reconnection": 97
+      },
+      "breaking_bad": {
+        "bridging_fiction_reality": 594,
+        "collective_belonging": 426,
+        "nostalgia_reconnection": 155
+      }
+    },
+    "by_fandom_subtheme": {
+      "harry_potter": {
+        "collective_belonging/ongoing_community": 611,
+        "bridging_fiction_reality/sensory_immersion": 515,
+        "bridging_fiction_reality/behind_the_scenes": 487,
+        "collective_belonging/instant_community": 262,
+        "nostalgia_reconnection/childhood_identity": 221,
+        "bridging_fiction_reality/narrative_completion": 217,
+        "bridging_fiction_reality/reality_verification": 147,
+        "nostalgia_reconnection/intergenerational": 95,
+        "nostalgia_reconnection/escapism_coping": 50,
+        "collective_belonging/shared_grief": 35
+      },
+      "game_of_thrones": {
+        "collective_belonging/ongoing_community": 350,
+        "bridging_fiction_reality/sensory_immersion": 270,
+        "bridging_fiction_reality/behind_the_scenes": 218,
+        "bridging_fiction_reality/narrative_completion": 183,
+        "bridging_fiction_reality/reality_verification": 162,
+        "collective_belonging/instant_community": 128,
+        "nostalgia_reconnection/childhood_identity": 113,
+        "nostalgia_reconnection/escapism_coping": 47,
+        "nostalgia_reconnection/intergenerational": 40,
+        "collective_belonging/shared_grief": 21
+      },
+      "sherlock": {
+        "bridging_fiction_reality/sensory_immersion": 318,
+        "bridging_fiction_reality/reality_verification": 226,
+        "bridging_fiction_reality/behind_the_scenes": 208,
+        "bridging_fiction_reality/narrative_completion": 193,
+        "collective_belonging/instant_community": 82,
+        "nostalgia_reconnection/childhood_identity": 52,
+        "nostalgia_reconnection/escapism_coping": 33,
+        "collective_belonging/ongoing_community": 15,
+        "nostalgia_reconnection/intergenerational": 12,
+        "collective_belonging/shared_grief": 7
+      },
+      "breaking_bad": {
+        "collective_belonging/ongoing_community": 234,
+        "bridging_fiction_reality/reality_verification": 186,
+        "bridging_fiction_reality/sensory_immersion": 174,
+        "collective_belonging/instant_community": 163,
+        "bridging_fiction_reality/behind_the_scenes": 140,
+        "bridging_fiction_reality/narrative_completion": 94,
+        "nostalgia_reconnection/childhood_identity": 90,
+        "nostalgia_reconnection/escapism_coping": 34,
+        "nostalgia_reconnection/intergenerational": 31,
+        "collective_belonging/shared_grief": 29
+      }
+    }
+  },
+  "emotion_distribution": {
+    "overall": {
+      "belonging": 14460,
+      "connection": 12501,
+      "wonder": 12412,
+      "awe": 4938,
+      "disappointment": 2560,
+      "loss": 2462,
+      "frustration": 2256,
+      "curiosity": 1999,
+      "excitement": 1415,
+      "joy": 1240,
+      "nostalgia": 922,
+      "gratitude": 676,
+      "sadness": 396,
+      "grief": 369,
+      "love": 307,
+      "emptiness": 124
+    },
+    "by_fandom": {
+      "harry_potter": {
+        "belonging": 4418,
+        "wonder": 3823,
+        "connection": 3745,
+        "awe": 1298,
+        "curiosity": 661,
+        "excitement": 495,
+        "disappointment": 486,
+        "frustration": 425,
+        "loss": 398,
+        "nostalgia": 338,
+        "joy": 310,
+        "gratitude": 119,
+        "sadness": 66,
+        "love": 66,
+        "grief": 58,
+        "emptiness": 14
+      },
+      "game_of_thrones": {
+        "belonging": 3598,
+        "wonder": 3271,
+        "connection": 3240,
+        "awe": 1355,
+        "loss": 542,
+        "curiosity": 359,
+        "disappointment": 320,
+        "excitement": 300,
+        "joy": 258,
+        "frustration": 242,
+        "nostalgia": 119,
+        "sadness": 69,
+        "gratitude": 60,
+        "love": 57,
+        "grief": 55,
+        "emptiness": 14
+      },
+      "sherlock": {
+        "belonging": 2303,
+        "connection": 2016,
+        "wonder": 1696,
+        "disappointment": 654,
+        "frustration": 542,
+        "awe": 506,
+        "loss": 493,
+        "curiosity": 446,
+        "excitement": 293,
+        "joy": 156,
+        "nostalgia": 139,
+        "sadness": 114,
+        "grief": 113,
+        "gratitude": 104,
+        "emptiness": 61,
+        "love": 54
+      },
+      "breaking_bad": {
+        "belonging": 4141,
+        "wonder": 3622,
+        "connection": 3500,
+        "awe": 1779,
+        "disappointment": 1100,
+        "frustration": 1047,
+        "loss": 1029,
+        "curiosity": 533,
+        "joy": 516,
+        "gratitude": 393,
+        "excitement": 327,
+        "nostalgia": 326,
+        "sadness": 147,
+        "grief": 143,
+        "love": 130,
+        "emptiness": 35
+      }
+    }
+  },
+  "language_breakdown": {
+    "passage_counts": {
+      "en": 11268,
+      "de": 3498,
+      "it": 2423,
+      "es": 1897,
+      "pt": 470,
+      "fr": 276
+    },
+    "themes_by_language": {
+      "en": {
+        "bridging_fiction_reality": 3514,
+        "collective_belonging": 1816,
+        "nostalgia_reconnection": 778
+      },
+      "de": {
+        "bridging_fiction_reality": 84,
+        "collective_belonging": 8,
+        "nostalgia_reconnection": 1
+      },
+      "es": {
+        "collective_belonging": 90,
+        "bridging_fiction_reality": 74,
+        "nostalgia_reconnection": 33
+      },
+      "it": {
+        "bridging_fiction_reality": 25,
+        "collective_belonging": 21,
+        "nostalgia_reconnection": 6
+      },
+      "pt": {
+        "bridging_fiction_reality": 34,
+        "collective_belonging": 2
+      },
+      "fr": {
+        "bridging_fiction_reality": 7
+      }
+    },
+    "emotions_by_language": {
+      "en": {
+        "belonging": 8828,
+        "connection": 8153,
+        "wonder": 7365,
+        "awe": 2049,
+        "loss": 1691,
+        "curiosity": 979,
+        "disappointment": 841,
+        "frustration": 812,
+        "nostalgia": 615,
+        "excitement": 612,
+        "joy": 608,
+        "gratitude": 306,
+        "love": 214,
+        "sadness": 190,
+        "grief": 155,
+        "emptiness": 57
+      },
+      "de": {
+        "belonging": 2728,
+        "wonder": 2111,
+        "connection": 1882,
+        "awe": 822,
+        "disappointment": 628,
+        "frustration": 503,
+        "curiosity": 492,
+        "excitement": 423,
+        "joy": 169,
+        "loss": 156,
+        "nostalgia": 126,
+        "grief": 123,
+        "gratitude": 111,
+        "sadness": 83,
+        "emptiness": 37,
+        "love": 24
+      },
+      "es": {
+        "belonging": 1081,
+        "wonder": 1066,
+        "connection": 915,
+        "awe": 809,
+        "disappointment": 352,
+        "frustration": 294,
+        "loss": 237,
+        "excitement": 216,
+        "curiosity": 208,
+        "joy": 203,
+        "gratitude": 100,
+        "nostalgia": 84,
+        "sadness": 53,
+        "grief": 24,
+        "love": 21,
+        "emptiness": 14
+      },
+      "it": {
+        "wonder": 1420,
+        "belonging": 1371,
+        "connection": 1042,
+        "awe": 997,
+        "disappointment": 621,
+        "frustration": 540,
+        "loss": 326,
+        "joy": 239,
+        "curiosity": 203,
+        "gratitude": 148,
+        "excitement": 95,
+        "nostalgia": 76,
+        "grief": 62,
+        "sadness": 48,
+        "love": 47,
+        "emptiness": 10
+      },
+      "fr": {
+        "connection": 175,
+        "wonder": 158,
+        "belonging": 139,
+        "awe": 79,
+        "frustration": 68,
+        "disappointment": 66,
+        "curiosity": 52,
+        "loss": 27,
+        "excitement": 19,
+        "sadness": 13,
+        "joy": 8,
+        "gratitude": 8,
+        "nostalgia": 5,
+        "grief": 5,
+        "emptiness": 2
+      },
+      "pt": {
+        "connection": 334,
+        "belonging": 313,
+        "wonder": 292,
+        "awe": 182,
+        "curiosity": 65,
+        "disappointment": 52,
+        "excitement": 50,
+        "frustration": 39,
+        "loss": 25,
+        "nostalgia": 16,
+        "joy": 13,
+        "sadness": 9,
+        "emptiness": 4,
+        "gratitude": 3,
+        "love": 1
+      }
+    }
+  }
+}

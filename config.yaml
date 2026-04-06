@@ -1,0 +1,53 @@
+# ---------------------------------------------------
+# Blog Harvester — Configuration
+# ---------------------------------------------------
+# Collects long-form, emotionally rich fan tourism accounts
+# from publicly available blogs, travel sites, and forums.
+
+search:
+  # "google_cse" or "serper"
+  #   google_cse  — 100 free queries/day  (https://programmablesearchengine.google.com)
+  #   serper      — 2 500 free queries     (https://serper.dev)
+  backend: "serper"
+
+  google_cse:
+    api_key: ""       # paste your key here or set GOOGLE_CSE_API_KEY env var
+    cx_id: ""         # paste your CX ID here or set GOOGLE_CSE_CX_ID env var
+
+  serper:
+    api_key: ""       # paste your key here or set SERPER_API_KEY env var
+
+  results_per_query: 10
+  delay_between_requests: 2.0     # seconds between search API calls
+
+extraction:
+  timeout: 30                     # seconds per URL fetch
+  delay_between_fetches: 1.5      # seconds between page fetches
+
+filtering:
+  min_word_count: 300
+  min_paragraphs: 3
+  require_first_person: true
+  require_location_reference: true
+
+output:
+  directory: "output"
+
+# ISO 639-1 codes — supported: en, fr, de, es, it, pt, nl, th, ja, ko
+languages:
+  - en
+  - fr
+  - de
+  - es
+  - it
+  - pt
+
+fandoms:
+  - harry_potter
+  - game_of_thrones
+  - sherlock
+  - breaking_bad
+
+# Cap how many location terms per fandom are used in query generation.
+# Lower = fewer queries = faster; higher = broader coverage.
+max_locations_per_fandom: 8

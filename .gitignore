@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment and secrets
+.env
+*.env.local
+
+# Large output data (reproduce with the pipeline)
+output/harvested_posts.jsonl
+output/coded_passages.jsonl
+output/coded_passages.csv
+output/post_summaries.jsonl
+output/post_summaries.csv
+output/urls_seen.txt
+output/search_log.jsonl
+output/rejected_urls.txt
+
+# Logs
+*.log
+output/*.log
+
+# Generated Word documents
+output/*.docx
+
+# Keep the analysis report and gitkeep
+!output/analysis_report.json
+!output/.gitkeep
