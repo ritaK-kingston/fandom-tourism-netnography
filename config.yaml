@@ -1,53 +1,86 @@
-# ---------------------------------------------------
-# Blog Harvester — Configuration
-# ---------------------------------------------------
-# Collects long-form, emotionally rich fan tourism accounts
-# from publicly available blogs, travel sites, and forums.
+# ─────────────────────────────────────────────
+# Narrative Fan-Tourism Collection Pipeline — Config
+# ─────────────────────────────────────────────
+# Collects long-form, first-person, narrative-arc fan-tourism accounts
+# from a curated seed list + targeted narrative-bridge web search.
 
 search:
-  # "google_cse" or "serper"
-  #   google_cse  — 100 free queries/day  (https://programmablesearchengine.google.com)
-  #   serper      — 2 500 free queries     (https://serper.dev)
   backend: "serper"
-
-  google_cse:
-    api_key: ""       # paste your key here or set GOOGLE_CSE_API_KEY env var
-    cx_id: ""         # paste your CX ID here or set GOOGLE_CSE_CX_ID env var
-
   serper:
-    api_key: ""       # paste your key here or set SERPER_API_KEY env var
-
+    # Do NOT commit a real key. Set the SERPER_API_KEY environment variable
+    # (see .env.example), or paste a key here for local-only use.
+    api_key: ""
   results_per_query: 10
-  delay_between_requests: 2.0     # seconds between search API calls
+  delay_between_requests: 2.0
 
 extraction:
-  timeout: 30                     # seconds per URL fetch
-  delay_between_fetches: 1.5      # seconds between page fetches
+  timeout: 30
+  delay_between_fetches: 1.5
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 
+# Multi-stage filter thresholds (v2.3 tightened after spot-check audit)
 filtering:
-  min_word_count: 300
-  min_paragraphs: 3
-  require_first_person: true
-  require_location_reference: true
+  # Stage 1 — Length & form
+  min_word_count: 600          # narrative essays are longer than generic posts
+  max_word_count: 12000        # forum threads and listing pages are excluded
+  min_paragraphs: 6
+  min_first_person_ratio: 0.020  # ≥2% of tokens are first-person pronouns
 
-output:
-  directory: "output"
+  # Stage 2 — Co-occurrence (place-visit gate)
+  cooccurrence_window: 80              # narrative-moment window size (in words)
+  min_place_visit_windows: 2           # ≥2 windows with {fan-place + visit verb + first-person}
+  min_fandom_mentions: 5               # fandom must dominate the text
 
-# ISO 639-1 codes — supported: en, fr, de, es, it, pt, nl, th, ja, ko
+  # Stage 3 — Bridge phrase
+  require_bridge_phrase: true
+  marker_fp_proximity_chars: 320       # tourism marker must sit near first-person voice
+
+  # Stage 4 — Anti-patterns
+  apply_anti_patterns: true
+  max_travel_guide_hits: 3             # practical-guide language threshold
+  max_review_site_hits: 2              # TV-review / rating language threshold
+
+# Crawl pacing
+crawl:
+  max_pages_per_seed: 80       # per blog/site
+  max_depth: 3
+  respect_robots: true
+  per_domain_delay: 2.0
+
+# ISO 639-1 codes — supported by the harvesters
 languages:
   - en
+  - es
   - fr
   - de
-  - es
   - it
   - pt
+  - nl
+  - ru
+  - ja
+  - ko
+  - zh
+  - zh-Hant
+  - th
 
+# The four series in the final corpus (others were explored during harvesting)
 fandoms:
   - harry_potter
   - game_of_thrones
   - sherlock
   - breaking_bad
 
-# Cap how many location terms per fandom are used in query generation.
-# Lower = fewer queries = faster; higher = broader coverage.
-max_locations_per_fandom: 8
+output:
+  directory: "output"
+  raw_subdir: "raw"            # everything extracted (pre-filter)
+  accepted_subdir: "accepted"  # passed filter
+  rejected_subdir: "rejected"  # failed with reasons
+
+# Translation of non-English posts. The corpus was finalised with Google
+# Translate (deep-translator); NLLB settings retained for reference.
+translation:
+  model: "facebook/nllb-200-3.3B"
+  fp16: true
+  batch_size: 4
+  max_input_chars: 4000
+  target_lang: "eng_Latn"

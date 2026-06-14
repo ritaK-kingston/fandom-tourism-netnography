@@ -1,25 +1,23 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the accompanying paper."
-title: "Fandom Tourism Netnography — Computational Pipeline"
+title: "Fandom Tourism Netnography — Data-Collection Pipeline"
 type: software
 license: MIT
-repository-code: "https://github.com/OWNER/fandom-tourism-netnography"
+repository-code: "https://github.com/ritaK-kingston/fandom-tourism-netnography"
 keywords:
   - fan tourism
   - screen tourism
   - netnography
   - computational netnography
-  - NLP
-  - BERT embeddings
-  - emotion detection
-  - thematic analysis
+  - web scraping
+  - data collection
+  - multilingual corpus
   - filming locations
 abstract: >-
-  Companion code for a research paper on emotional motivations
-  behind post-series fan tourism to filming locations. The pipeline
-  collects long-form, multilingual blog posts from fans of
-  Harry Potter, Game of Thrones, Breaking Bad, and Sherlock;
-  segments them into passages; classifies each passage against
-  a theoretically grounded theme taxonomy using BERT embeddings
-  and cosine similarity; and detects expressed emotions via
-  zero-shot classification.
+  Companion data-collection code for a research paper on the emotional
+  motivations behind post-series fan tourism to filming locations. The
+  pipeline harvests long-form, first-person, multilingual blog posts,
+  travel diaries and YouTube vlog transcripts from fans of Harry Potter,
+  Game of Thrones, Breaking Bad, and Sherlock; applies multi-stage quality
+  filtering for genuine first-person fan-visit narratives; translates
+  non-English material; and merges the results into a deduplicated corpus.

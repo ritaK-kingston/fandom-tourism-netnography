@@ -1,15 +1,20 @@
-# Data collection
-trafilatura>=1.6.0
-langdetect>=1.0.9
-requests>=2.28.0
-pyyaml>=6.0
-tqdm>=4.64.0
+# Core collection
+trafilatura>=1.6.0      # main-content extraction from HTML
+langdetect>=1.0.9       # language identification
+requests>=2.28.0        # HTTP
+pyyaml>=6.0             # config.yaml
+tqdm>=4.64.0            # progress bars
+feedparser>=6.0.0       # RSS/sitemap discovery (seed crawler)
+beautifulsoup4>=4.11.0  # HTML parsing (Asian-platform discovery)
 
-# NLP pipeline
-torch>=2.0.0
-transformers>=4.30.0
-sentence-transformers>=2.2.0
-numpy>=1.24.0
+# YouTube vlog transcripts
+yt-dlp>=2024.0.0
+youtube-transcript-api>=0.6.0
 
-# Paper tools (optional — only needed for docx generation)
-python-docx>=0.8.11
+# Translation of non-English posts
+deep-translator>=1.11.0   # Google Translate (used to finalise the corpus)
+torch>=2.0.0              # only for the optional NLLB translator
+transformers>=4.30.0     # only for the optional NLLB translator
+
+# Corpus review PDF
+reportlab>=4.0.0
