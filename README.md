@@ -2,7 +2,7 @@
 
 Companion **data-collection** code and corpus for a research paper on the emotional motivations behind **post-series fan tourism** to filming locations, across four fandoms: *Harry Potter*, *Game of Thrones*, *Breaking Bad*, and *Sherlock*.
 
-This repository covers only the work to **collect the blogs and posts**: discovering candidate sources, extracting their text, filtering for genuine first-person fan-visit narratives, translating non-English material, and merging everything into a clean, deduplicated corpus. (The downstream thematic coding and paper-writing tooling are not part of this repository.)
+This repository covers the work to **collect the blogs and posts**: discovering candidate sources, extracting their text, filtering for genuine first-person fan-visit narratives, translating non-English material, and merging everything into a clean, deduplicated corpus. For transparency it also includes a [`validation/`](validation) directory documenting how the corpus was thematically coded and the (honest) inter-coder reliability of that coding.
 
 ---
 
@@ -10,13 +10,13 @@ This repository covers only the work to **collect the blogs and posts**: discove
 
 The finalised corpus (`corpus/`) is **34 long-form fan-visit narratives**, distilled from several thousand raw items by the multi-stage filters below.
 
-| | Posts |
-|---|---|
-| Harry Potter | 13 |
-| Breaking Bad | 9 |
-| Game of Thrones | 8 |
-| Sherlock | 4 |
-| **Total** | **34** |
+| | Posts | Passages |
+|---|---|---|
+| Harry Potter | 14 | 805 |
+| Breaking Bad | 9 | 530 |
+| Game of Thrones | 7 | 301 |
+| Sherlock | 4 | 175 |
+| **Total** | **34** | **1,811** |
 
 - **Languages:** English (21), Korean (11), Thai (2) — non-English posts are translated, with the original text retained.
 - **Platforms:** personal travel blogs (WordPress / Substack / independent, 11), Naver blogs (10), YouTube vlog transcripts (12), and one Thai discussion-forum (Pantip) post.
@@ -76,6 +76,7 @@ fandom-tourism-netnography/
 │   └── build_corpus_pdf.py      #   render corpus to review PDF
 │
 ├── corpus/                      # the collected posts (final corpus)
+├── validation/                  # thematic coding + inter-coder reliability
 └── docs/
     └── COLLECTION_PLAN.md
 ```
